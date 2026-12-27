@@ -3,32 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hesap silme / Account deletion · Money Lovatu</title>
+<meta name="robots" content="noindex">
+<title>Hesap silme | Money Lovatu</title>
 <style>
-body{margin:0;background:#0b0a1f;color:#e8e6ff;font:16px/1.6 system-ui,sans-serif}
-main{max-width:680px;margin:0 auto;padding:32px 20px}
-h1{font-size:26px}h2{font-size:18px;margin-top:28px}
-p,li{color:#b9b6da}a{color:#c4a5ff}hr{border:0;border-top:1px solid #2a2760;margin:40px 0}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#141932;color:#f5f6ff;font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+.w{max-width:680px;margin:0 auto;padding:0 20px}
+header .w{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.name{font-weight:700;font-size:18px;color:#f5f6ff;text-decoration:none}
+.lang{display:none;border:1px solid #2c397c;border-radius:12px;background:#151c4a;overflow:hidden}
+.js .lang{display:flex}
+.lang button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:0;background:none;color:#a3aae0;cursor:pointer}
+.lang button[aria-pressed=true]{background:#2c397c;color:#f5f6ff}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 12px;text-wrap:balance}
+h2{font-size:19px;line-height:1.3;margin:32px 0 6px}
+p,li{text-wrap:pretty;color:#c3c8f0;margin:0 0 12px;overflow-wrap:break-word}
+ul,ol{padding-left:22px;margin:0}
+.lead{font-size:20px;line-height:1.45}
+.status{color:#22d3ee}
+.flow{display:block;width:100%;height:clamp(150px,30vw,260px)}
+a{color:#22d3ee}
+:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+section+section{border-top:1px solid #2c397c;margin-top:48px;padding-top:12px}
+.js [data-l][hidden]{display:none}
+.js section+section{border:0;margin:0;padding:0}
+footer{border-top:1px solid #2c397c;margin-top:56px;padding:20px 0 40px}
+footer div[data-l]{display:flex;flex-wrap:wrap;gap:4px 24px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
-<body><main>
-<section lang="tr">
-<h1>Money Lovatu · Hesap silme</h1>
-<h2>Uygulamadan</h2>
-<ol><li>Money Lovatu'yu aç ve giriş yap.</li><li>Sağ üstteki profil simgesine, sonra en üstteki adına dokun.</li><li>"Hesabımı sil"e dokun ve onayla.</li></ol>
-<p>Hesabın ve buluttaki tüm kayıtların hemen ve kalıcı olarak silinir.</p>
-<h2>Uygulama olmadan</h2>
-<p>Hesabının e-posta adresinden <a href="mailto:koseerhurel@gmail.com?subject=Money%20Lovatu%20hesap%20silme">koseerhurel@gmail.com</a> adresine "Money Lovatu hesap silme" konulu bir e-posta gönder. Talep en geç 30 gün içinde yerine getirilir.</p>
+<body>
+<header><div class="w"><a class="name" href="./">Money Lovatu</a><div class="lang"><button type="button" value="tr" lang="tr">Türkçe</button><button type="button" value="en" lang="en">English</button><button type="button" value="sv" lang="sv">Svenska</button></div></div></header>
+<main class="w">
+<section data-l="tr" lang="tr">
+<h1>Money Lovatu hesabını silme</h1>
+<h2>Uygulamadan</h2><ol><li>Money Lovatu'yu aç ve giriş yap.</li><li>Sağ üstteki profil simgesine, sonra en üstteki adına dokun.</li><li>"Hesabımı sil"e dokun ve onayla.</li></ol>
+<h2>Uygulama olmadan</h2><p>Hesabının e-posta adresinden "Money Lovatu hesap silme" konulu bir e-posta gönder. Şifre, kart ya da ekstre bilgisi yazma. Talebin en geç 30 gün içinde yerine getirilir.</p><p><a href="mailto:koseerhurel@gmail.com?subject=Money%20Lovatu%20hesap%20silme">koseerhurel@gmail.com</a></p>
+<h2>Silinenler</h2><ul><li>Hesabın, adın ve e-posta adresin</li><li>Buluttaki kişisel kayıtların</li><li>Kurduğun gruplar (üyelerin telefonunda bir kopya kalabilir)</li><li>Uygulamadan sildiysen o telefondaki veriler</li></ul>
+<h2>Kalanlar</h2><ul><li>Ortak hesapta kalan eşinin gördüğü ortak kayıtlar</li><li>Başkasının grubuna eklediğin harcamalar; hesabınla bağı kaldırılır</li><li>Diğer telefonlarındaki kopyalar ve dışarı aktardığın dosyalar</li><li>Sağlayıcının yedekleri ve güvenlik kayıtları, süreleri dolana kadar</li></ul>
 </section>
-<hr>
-<section lang="en">
-<h1>Money Lovatu · Delete your account</h1>
-<h2>In the app</h2>
-<ol><li>Open Money Lovatu and sign in.</li><li>Tap the profile icon at the top right, then your name at the top.</li><li>Tap "Delete my account" and confirm.</li></ol>
-<p>Your account and all records in the cloud are deleted immediately and permanently.</p>
-<h2>Without the app</h2>
-<p>Send an email with the subject "Money Lovatu account deletion" from your account's address to <a href="mailto:koseerhurel@gmail.com?subject=Money%20Lovatu%20account%20deletion">koseerhurel@gmail.com</a>. Requests are completed within 30 days.</p>
+<section data-l="en" lang="en">
+<h1>Delete your Money Lovatu account</h1>
+<h2>In the app</h2><ol><li>Open Money Lovatu and sign in.</li><li>Tap the profile icon at the top right, then your name at the top.</li><li>Tap "Delete my account" and confirm.</li></ol>
+<h2>Without the app</h2><p>Send an email with the subject "Money Lovatu account deletion" from your account's address. Do not include passwords, card or statement details. Your request is completed within 30 days.</p><p><a href="mailto:koseerhurel@gmail.com?subject=Money%20Lovatu%20account%20deletion">koseerhurel@gmail.com</a></p>
+<h2>What is deleted</h2><ul><li>Your account, name and email address</li><li>Your personal records in the cloud</li><li>Groups you created (members may keep a copy on their phones)</li><li>The data on that phone, if you delete from the app</li></ul>
+<h2>What remains</h2><ul><li>Shared records your partner still sees in the shared account</li><li>Expenses you added to someone else's group; the link to your account is removed</li><li>Copies on your other phones and files you exported</li><li>The provider's backups and security logs, until they expire</li></ul>
 </section>
-<p><a href="./">Gizlilik / Privacy</a></p>
-</main></body>
+<section data-l="sv" lang="sv">
+<h1>Radera ditt Money Lovatu-konto</h1>
+<h2>I appen</h2><ol><li>Öppna Money Lovatu och logga in.</li><li>Tryck på profilikonen uppe till höger och sedan på ditt namn överst.</li><li>Tryck på "Radera mitt konto" och bekräfta.</li></ol>
+<h2>Utan appen</h2><p>Skicka ett mejl med ämnet "Radera Money Lovatu-konto" från kontots e-postadress. Skriv inte lösenord, kort- eller utdragsuppgifter. Din begäran utförs inom 30 dagar.</p><p><a href="mailto:koseerhurel@gmail.com?subject=Radera%20Money%20Lovatu-konto">koseerhurel@gmail.com</a></p>
+<h2>Det som raderas</h2><ul><li>Ditt konto, namn och din e-postadress</li><li>Dina personliga poster i molnet</li><li>Grupper du skapat (medlemmar kan ha kvar en kopia på sina telefoner)</li><li>Data på den telefonen, om du raderar från appen</li></ul>
+<h2>Det som finns kvar</h2><ul><li>Delade poster som din partner fortfarande ser i det delade kontot</li><li>Utgifter du lagt till i någon annans grupp; kopplingen till ditt konto tas bort</li><li>Kopior på dina andra telefoner och filer du exporterat</li><li>Leverantörens säkerhetskopior och säkerhetsloggar, tills de löper ut</li></ul>
+</section>
+</main>
+<footer><div class="w">
+<div data-l="tr" lang="tr"><a href="./">Ana sayfa</a><a href="privacy.html">Gizlilik</a><a href="delete-account.html">Hesap silme</a><a href="mailto:koseerhurel@gmail.com">İletişim</a></div>
+<div data-l="en" lang="en"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="mailto:koseerhurel@gmail.com">Contact</a></div>
+<div data-l="sv" lang="sv"><a href="./">Startsida</a><a href="privacy.html">Integritet</a><a href="delete-account.html">Radera konto</a><a href="mailto:koseerhurel@gmail.com">Kontakt</a></div>
+</div></footer>
+<script>
+(function(){var L=['tr','en','sv'],d=document,r=d.documentElement;r.classList.add('js');
+function get(){try{return localStorage.getItem('lang')}catch(e){}}
+function show(l){r.lang=l;d.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.dataset.l!==l});
+d.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.value===l)});
+var h=d.querySelector('main [data-l="'+l+'"] h1');if(h)d.title=h.textContent+(h.textContent.indexOf('Money Lovatu')<0?' | Money Lovatu':'')}
+var l=[location.hash.slice(1),get()].concat((navigator.languages||[]).map(function(x){return x.slice(0,2)})).find(function(x){return L.indexOf(x)>=0})||'en';show(l);
+d.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){try{localStorage.setItem('lang',b.value)}catch(e){}show(b.value)}})})();
+</script>
+</body>
 </html>

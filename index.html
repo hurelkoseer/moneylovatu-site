@@ -3,40 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik / Privacy · Money Lovatu</title>
+<meta name="robots" content="noindex">
+<title>Money Lovatu</title>
 <style>
-body{margin:0;background:#0b0a1f;color:#e8e6ff;font:16px/1.6 system-ui,sans-serif}
-main{max-width:680px;margin:0 auto;padding:32px 20px}
-h1{font-size:26px}h2{font-size:18px;margin-top:28px}
-p,li{color:#b9b6da}a{color:#c4a5ff}hr{border:0;border-top:1px solid #2a2760;margin:40px 0}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#141932;color:#f5f6ff;font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+.w{max-width:680px;margin:0 auto;padding:0 20px}
+header .w{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.name{font-weight:700;font-size:18px;color:#f5f6ff;text-decoration:none}
+.lang{display:none;border:1px solid #2c397c;border-radius:12px;background:#151c4a;overflow:hidden}
+.js .lang{display:flex}
+.lang button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:0;background:none;color:#a3aae0;cursor:pointer}
+.lang button[aria-pressed=true]{background:#2c397c;color:#f5f6ff}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 12px;text-wrap:balance}
+h2{font-size:19px;line-height:1.3;margin:32px 0 6px}
+p,li{text-wrap:pretty;color:#c3c8f0;margin:0 0 12px;overflow-wrap:break-word}
+ul,ol{padding-left:22px;margin:0}
+.lead{font-size:20px;line-height:1.45}
+.status{color:#22d3ee}
+.flow{display:block;width:100%;height:clamp(150px,30vw,260px)}
+a{color:#22d3ee}
+:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+section+section{border-top:1px solid #2c397c;margin-top:48px;padding-top:12px}
+.js [data-l][hidden]{display:none}
+.js section+section{border:0;margin:0;padding:0}
+footer{border-top:1px solid #2c397c;margin-top:56px;padding:20px 0 40px}
+footer div[data-l]{display:flex;flex-wrap:wrap;gap:4px 24px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
-<body><main>
-<section lang="tr"><h1>Money Lovatu · Gizlilik</h1><p>Son güncelleme: 27.12.2026</p><h2>Hangi veriler işlenir</h2><p>Girdiğin hareketler, ödemeler, kart ekstresi tutarları, bütçe limitleri ve notlar. Hesap açarsan ayrıca adın (soyadın isteğe bağlı), e-posta adresin ve şifren (şifre yalnızca özetlenmiş halde saklanır). Sesle giriş kullanırsan konuşman telefonun ses tanıma hizmetine (çoğu telefonda Google) gidebilir; uygulama ses kaydını saklamaz.</p>
-<h2>Nerede saklanır</h2><p>Hesap açmak zorunda değilsin: hesapsız kullanırsan veriler yalnızca telefonunda kalır ve buluta gönderilmez. Hesap açarsan hesapsız eklediğin kayıtlar hesabına yalnızca sen onaylarsan taşınır. Veriler telefonunda ve Supabase üzerinde, AB içinde (Stockholm) saklanır. Çıkış yapınca kayıtların ekrandan kalkar ve aynı hesapla yeniden girene kadar telefonda kenarda tutulur. Supabase bizim adımıza veri işleyen hizmet sağlayıcıdır ve güvenlik için IP adresi gibi sunucu kayıtlarını bir süre tutabilir. Aktarım şifrelidir. İsteğe bağlı Gizli mod kişisel kayıtlarını uçtan uca şifreler (Profil &gt; Güvenlik); kapalıyken uçtan uca şifreleme yoktur.</p>
-<h2>Ortak hesap</h2><p>Bir kişiyi davet eder ve o kabul ederse, "Ortak" işaretlediğin kayıtları (tutar, kategori, not, tarih, adın) ikiniz de görür ve değiştirirsiniz. Birbirinizin e-posta adresi görünür. "Kişisel" kayıtlar paylaşılmaz.</p>
-<h2>Gmail (isteğe bağlı)</h2><p>Profil &gt; Bağlantılar'dan "Gmail'den ekstreleri tara"yı seçersen Google'a Gmail'i salt okunur okuma izni verirsin. Google bu izni tüm posta kutusunu okuma izni olarak gösterir; uygulama yalnızca kart ekstresi sorgusuna uyan e-postaları açar. E-posta ve PDF eki telefonunda okunur, sunucuya gönderilmez ve saklanmaz. Uygulamaya ekstre tutarı, vade, kartın son 4 hanesi ve ekstredeki kalemler geçer (bunlar aşağıdaki "Ekstre kalemleri" bölümündeki gibi saklanır). Normal taramada yazmadan önce sana sorulur; "Eski ekstre kalemlerini doldur"da kaç aylık aranacağını seçtikten sonra yalnızca mevcut kartlarının kalemleri onaysız yazılır. Tarama başlamadan önce hangi Google hesabının taranacağı gösterilir. Uygulamadan çıkış yapınca Google oturumu da kapatılır ve tarama kaydı silinir. İzni istediğin an Google hesabından kaldırabilirsin.</p>
-<h2>Ekstre kalemleri</h2><p>Kart ekstresini paylaştığında, PDF olarak yüklediğinde ya da Gmail taramasında bulunduğunda, ekstredeki kalemler (satıcı açıklaması, tarih, tutar, taksit bilgisi, faiz/ücret ve ödeme satırları) telefonunda okunur. PDF dosyası saklanmaz, yalnızca bu kalemler kayda geçer. Kalemler hesabına bağlı olarak buluta senkronlanır ve yedek dosyasına girer. Gizli mod açıksa kişisel kayıtlarla birlikte şifrelenir; ortak hesap ve grup kayıtları şifrelenmez.</p>
-<h2>Google Takvim (isteğe bağlı)</h2><p>Profil &gt; Bağlantılar'dan "Takvimden al"ı seçersen Google'a takvimini yalnızca okuma izni verirsin. Önümüzdeki 1 yılın etkinlik başlıkları telefonunda taranır; vergi, borç, sigorta, fatura gibi para ile ilgili olanlar sana sorulur. Takvim içeriği sunucuya gönderilmez ve saklanmaz; uygulamaya yalnızca onayladığın ödemenin adı, günü ve tutarı geçer. Takvime hiçbir şey yazılmaz. İzni istediğin an Google hesabından kaldırabilirsin.</p>
-<h2>Grup paylaşımı</h2><p>Seyahat grubuna birini davet edersen grup buluta çıkar; üyeler grubun adını, taraflarını ve harcamaları görür, birbirlerinin e-posta adresi de görünür. Davet etmediğin grup yalnızca telefonunda ve yedeğinde kalır.</p>
-<h2>Ne için kullanılır</h2><p>Yalnızca uygulamanın çalışması, yedekleme ve cihazlar arası senkron için. Reklam ya da izleme aracı yoktur, verilerin satılmaz.</p>
-<h2>Bildirimler</h2><p>Ödeme hatırlatmaları telefonunda kurulur. Banka bildirimlerini okuma iznini açarsan (isteğe bağlı) yalnızca desteklenen banka ve ödeme uygulamalarının bildirimleri telefonunda okunur ve uygulamayı açana kadar telefonda bekletilir. Bildirim metni sunucuya gönderilmez; harcama yalnızca sen onaylarsan yazılır.</p>
-<h2>Ne kadar saklanır ve nasıl silinir</h2><p>Sildiğin kaydın içeriği buluttan kaldırılır, yalnızca "silindi" izi kalır. Profil &gt; Hesap &gt; Hesabımı sil ile hesabın ve buluttaki tüm verilerin kalıcı olarak silinir. Hesabı silince telefondaki veriler de silinir. Ortak hesaba eklediğin kayıtlar, sen ayrılsan ya da hesabını silsen de eşinin hesabında kalır.</p>
-<h2>Hakların (GDPR)</h2><p>Verilerine erişme, düzeltme, silme ve dışa aktarma hakkın var (Profil &gt; Yedek). Şikayet için İsveç veri koruma kurumuna (IMY) başvurabilirsin.</p>
-<h2>İletişim</h2><p>Veri sorumlusu: Hürel Köseer. İletişim: koseerhurel@gmail.com</p></section>
-<hr>
-<section lang="en"><h1>Money Lovatu · Privacy</h1><p>Last updated: 27.12.2026</p><h2>What data is processed</h2><p>The transactions, payments, card statement amounts, budget limits and notes you enter. If you create an account, also your name (last name optional), email address and password (the password is stored only as a hash). If you use voice input, your speech may be sent to the phone's speech recognition service (Google on most phones); the app does not keep the recording.</p>
-<h2>Where it is stored</h2><p>You do not have to create an account: without one, your data stays only on your phone and is not sent to the cloud. With an account, records you added without an account move to your account only if you confirm. Data is stored on your phone and with Supabase inside the EU (Stockholm). When you sign out your records disappear from the screen and are kept aside on the phone until you sign in with the same account again. Supabase is a processor acting on our behalf and may keep server logs such as IP addresses for a while for security. Data is encrypted in transit. Optional Private mode encrypts your personal records end to end (Profile &gt; Security); when it is off there is no end-to-end encryption.</p>
-<h2>Shared account</h2><p>If you invite one person and they accept, you both see and can change the records you mark "Shared" (amount, category, note, date, your name). You see each other's email address. "Personal" records are not shared. Shared records stay in your partner's account even if you leave or delete yours.</p>
-<h2>Gmail (optional)</h2><p>If you choose "Scan Gmail for statements" in Profile &gt; Connections, you give Google read-only access to Gmail. Google describes this as permission to read the whole mailbox; the app only opens e-mails that match the card statement search. The e-mail and PDF attachment are read on your phone and are never sent to a server or stored. The statement amount, due date, last 4 digits of the card and the items on the statement reach the app (stored as described in "Statement items" below). In the normal scan you are asked before anything is written; with "Fill in old statement items", after you choose how many months to search, only the items of your existing cards are written without asking. The Google account that will be scanned is shown before the scan starts. Signing out of the app also signs out of Google and clears the scan record. You can remove the permission in your Google account at any time.</p>
-<h2>Statement items</h2><p>When you share a card statement, upload it as a PDF or it is found by the Gmail scan, the items on it (merchant description, date, amount, instalment info, interest/fee lines and payment lines) are read on your phone. The PDF file is not stored, only these items are saved. The items sync to the cloud with your account and are included in the backup file. With Private mode on they are encrypted like your other personal records; shared account and group records are not encrypted.</p>
-<h2>Google Calendar (optional)</h2><p>If you choose "Import from calendar" in Profile &gt; Connections, you give Google read-only access to your calendar. Event titles for the next year are scanned on your phone; money-related ones such as tax, debt, insurance or bills are offered to you. Calendar content is never sent to a server or stored; only the name, day and amount of a payment you confirm reach the app. Nothing is written to the calendar. You can remove the permission in your Google account at any time.</p>
-<h2>Group sharing</h2><p>If you invite someone to a trip group, the group is stored in the cloud; members see its name, parties and expenses, and each other's email address. A group you never invite anyone to stays on your phone and in your backup.</p>
-<h2>What it is used for</h2><p>Only to run the app, back up and sync between your devices. There are no ads or tracking tools, and your data is not sold.</p>
-<h2>Notifications</h2><p>Payment reminders are scheduled on your phone. If you allow reading bank notifications (optional), only notifications from supported bank and payment apps are read on your phone and held there until you open the app. The notification text is never sent to a server; a purchase is saved only if you confirm it.</p>
-<h2>Retention and deletion</h2><p>When you delete a record its content is removed from the cloud; only a "deleted" marker remains. Profile &gt; Account &gt; Delete my account permanently removes your account and all cloud data. Deleting the account also removes the data on the phone.</p>
-<h2>Your rights (GDPR)</h2><p>You can access, correct, delete and export your data (Profile &gt; Backup). You can complain to the Swedish data protection authority (IMY).</p>
-<h2>Contact</h2><p>Data controller: Hürel Köseer. Contact: koseerhurel@gmail.com</p></section>
-<p><a href="delete-account.html">Hesap silme / Delete your account</a></p>
-</main></body>
+<body>
+<header><div class="w"><a class="name" href="./">Money Lovatu</a><div class="lang"><button type="button" value="tr" lang="tr">Türkçe</button><button type="button" value="en" lang="en">English</button><button type="button" value="sv" lang="sv">Svenska</button></div></div></header>
+<svg class="flow" viewBox="0 0 420 260" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="n"><stop stop-color="#22D3EE"/><stop offset=".4" stop-color="#4F6BFF"/><stop offset=".7" stop-color="#8B5CF6"/><stop offset="1" stop-color="#D946EF"/></linearGradient>
+<linearGradient id="f" x2="0" y2="1"><stop stop-color="#8B5CF6" stop-opacity=".4"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient></defs>
+<path fill="url(#f)" d="M-20 210C40 205 60 120 112 118C164 116 168 200 214 196C260 192 268 70 318 58C368 46 380 78 440 14V260H-20Z"/>
+<path fill="none" stroke="url(#n)" stroke-width="4" vector-effect="non-scaling-stroke" d="M-20 210C40 205 60 120 112 118C164 116 168 200 214 196C260 192 268 70 318 58C368 46 380 78 440 14"/></svg>
+<main class="w">
+<section data-l="tr" lang="tr">
+<h1>Paranı tek yerden yönet</h1><p class="lead">Gelirini, faturalarını, kart ekstrelerini ve ortak harcamalarını tek uygulamada takip et.</p><p class="status">Android için hazırlanıyor.</p>
+<h2>Ay sonunda ne kalacak?</h2><p>Gelirinden giderin ve ödenecek faturaların düşülür, kalan tutarı görürsün.</p>
+<h2>Ödeme günü kaçmasın</h2><p>Fatura, vergi ve kart ödemeleri takvimde durur, günü gelmeden hatırlatılır.</p>
+<h2>Kart ekstresi</h2><p>PDF ekstre telefonunda okunur, kalemleri ve son ödeme günü yazılır.</p>
+<h2>Eşinle ve arkadaşlarınla</h2><p>Eşinle ortak gelir ve gideri, grupta kimin kime ne vereceğini gör.</p>
+<h2>Hesapsız da çalışır</h2><p>Hesap açmazsan kayıtların buluta gönderilmez. Reklam yok.</p>
+</section>
+<section data-l="en" lang="en">
+<h1>Manage your money in one place</h1><p class="lead">Keep track of income, bills, card statements and shared expenses in one app.</p><p class="status">In preparation for Android.</p>
+<h2>What will be left this month?</h2><p>Your spending and unpaid bills are taken off your income, so you see what remains.</p>
+<h2>Never miss a due date</h2><p>Bills, taxes and card payments sit in the calendar and you are reminded before the day.</p>
+<h2>Card statements</h2><p>PDF statements are read on your phone, and their items and due date are filled in.</p>
+<h2>With your partner and friends</h2><p>See shared income and spending with your partner, and who owes whom in a group.</p>
+<h2>Works without an account</h2><p>Without an account your records are not sent to the cloud. No ads.</p>
+</section>
+<section data-l="sv" lang="sv">
+<h1>Hantera dina pengar på ett ställe</h1><p class="lead">Håll koll på inkomster, räkningar, kortutdrag och delade utgifter i en app.</p><p class="status">Under utveckling för Android.</p>
+<h2>Vad blir kvar den här månaden?</h2><p>Utgifter och obetalda räkningar dras från inkomsten, så att du ser vad som är kvar.</p>
+<h2>Missa ingen förfallodag</h2><p>Räkningar, skatt och kortbetalningar finns i kalendern och du påminns i förväg.</p>
+<h2>Kortutdrag</h2><p>PDF-utdrag läses på telefonen och rader och förfallodag fylls i.</p>
+<h2>Med din partner och vänner</h2><p>Se gemensamma inkomster och utgifter med din partner, och vem som är skyldig vem i en grupp.</p>
+<h2>Fungerar utan konto</h2><p>Utan konto skickas dina poster inte till molnet. Inga annonser.</p>
+</section>
+</main>
+<footer><div class="w">
+<div data-l="tr" lang="tr"><a href="./">Ana sayfa</a><a href="privacy.html">Gizlilik</a><a href="delete-account.html">Hesap silme</a><a href="mailto:koseerhurel@gmail.com">İletişim</a></div>
+<div data-l="en" lang="en"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="mailto:koseerhurel@gmail.com">Contact</a></div>
+<div data-l="sv" lang="sv"><a href="./">Startsida</a><a href="privacy.html">Integritet</a><a href="delete-account.html">Radera konto</a><a href="mailto:koseerhurel@gmail.com">Kontakt</a></div>
+</div></footer>
+<script>
+(function(){var L=['tr','en','sv'],d=document,r=d.documentElement;r.classList.add('js');
+function get(){try{return localStorage.getItem('lang')}catch(e){}}
+function show(l){r.lang=l;d.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.dataset.l!==l});
+d.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.value===l)});
+var h=d.querySelector('main [data-l="'+l+'"] h1');if(h)d.title=h.textContent+(h.textContent.indexOf('Money Lovatu')<0?' | Money Lovatu':'')}
+var l=[location.hash.slice(1),get()].concat((navigator.languages||[]).map(function(x){return x.slice(0,2)})).find(function(x){return L.indexOf(x)>=0})||'en';show(l);
+d.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){try{localStorage.setItem('lang',b.value)}catch(e){}show(b.value)}})})();
+</script>
+</body>
 </html>
